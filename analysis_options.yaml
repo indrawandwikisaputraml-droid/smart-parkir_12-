@@ -1,6 +1,3 @@
-# Aturan lint Project Akhir PBO.
-# Daftar ini SAMA dengan Langkah 1.1 Modul Praktikum 11 (delapan aturan).
-# Letakkan di akar proyek (sejajar dengan folder lib/, bukan di dalamnya).
 linter:
   rules:
     - camel_case_types

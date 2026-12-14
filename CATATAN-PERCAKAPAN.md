@@ -5,6 +5,24 @@ Berkas ini merangkum seluruh percakapan, urut waktu, untuk arsip kelompok
 dianjurkan menyalin bagian yang relevan ke `LOG-AI.md`, dengan jujur dan memakai
 kata-kata sendiri.
 
+## Proses kerja kelompok (dari grup WhatsApp)
+
+| Tanggal | Kejadian | Keputusan atau hasil |
+|---|---|---|
+| 23 Nov | Belum ada progres; kelompok bertanya soal tema | Tema A (Parkir Pintar Kampus) dipilih |
+| 1 Des | Kerja kelompok di workshop; instruksi UAS dibagikan | Mulai dibaca bersama |
+| 2 Des | Jadwal kerja kelompok belum cocok | Ditunda |
+| 6 Des | Zip referensi dibagikan; Ulum tidak bisa membuka zip dan minta dikirim ulang | Kode referensi ditulis ulang per bagian; pembagian "seperti kemarin"; fokus memakai repositori GitHub |
+| 7 Des | Anggota bingung membaca modul pengerjaan; Indra mencari tahu fungsi repositori lewat video | Repositori dipakai agar tidak mengirim zip bolak-balik |
+| 8 Des | Indra menyusun draf jawaban teori (pewarisan, abstract-interface-mixin, polimorfisme, SOLID) | Draf disepakati ("Bebas", "okeee") |
+| 9 Des | Repositori GitHub pertama dibuat dan dibagikan | Dipakai sebagai wadah kode |
+| 11 Des | Anggota membuat akun GitHub, memasang GitHub Desktop; Asti kesulitan login | Setelah dicoba ulang Asti akhirnya bisa masuk; kolaborator diundang |
+| 12 Des | Kerja kelompok lewat Discord; Asti mengumpulkan modul praktikum dari Edlink; Modul 10 dan 13 dicari; panduan pembagian tugas dibagikan | Modul 10 dan 13 diteruskan ke grup; pembagian tugas disepakati; seluruh kode lama di repositori dihapus agar ditulis ulang per bagian |
+| 12 Des | Indra bertanya apakah berkas `lib/` terlalu banyak | Kode disederhanakan menjadi 12 berkas; repositori baru `smart-parkir_12-` dibuat; Asti dan Ulum clone ulang |
+| 13 Des | Indra mengerjakan `pubspec.yaml`, `aturan_parkir.dart`, `antarmuka.dart`; Asti mengerjakan `kegagalan_parkir.dart` dan `slot_parkir.dart`; ada kebingungan siapa yang boleh push | Aturan kerja: `git pull` dulu sebelum ngoding, dan **berkabar sebelum push** supaya tidak tabrakan |
+| 14 Des | Asti menyelesaikan `transaksi_parkir.dart`; Ulum menyelesaikan `repositori.dart` dan `sensor_slot.dart`; `sistem_parkir.dart` diisi Asti dengan bantuan AI dan perlu diperiksa | Indra menyiapkan pengecekan; kelompok membahas format presentasi (jelaskan bergantian, lalu live coding) |
+| 15 Des | Indra selesai `analysis_options.yaml` dan `kendaraan.dart`; Ulum selesai `laporan_parkir.dart` dan `parkir_pintar.dart`; `main.dart` dikerjakan; hasil `dart run lib/main.dart` dicek | Keluaran demo diperiksa dan angkanya cocok dengan aturan tarif |
+
 ## 1. Permintaan awal
 - Pengguna melampirkan instruksi UAS (Project Akhir PBO) dan memilih Domain A (Parkir Pintar Kampus).
 - Diminta: langkah pengerjaan detail, 100% sesuai instruksi UAS, dengan keterangan diambil dari modul berapa, dikerjakan sampai selesai.
@@ -56,23 +74,3 @@ berkas yang berkaitan:
 | `main.dart` | demo |
 
 Jumlah kelas tetap 17 (non-exception), jauh di atas minimal 8. Ke-13 kebutuhan teknis UAS tetap terpenuhi.
-
-## 7. Catatan jujur yang berlaku di seluruh percakapan
-- Dart SDK tidak bisa dipasang di lingkungan Claude, jadi `dart pub get`, `dart format`, `dart analyze`, `dart run`, dan uji
-  **belum pernah dijalankan** oleh Claude. Hanya sintaks yang diperiksa (tree-sitter-dart). Kelompok wajib menjalankannya sendiri.
-- Modul 1, 7, 8, 10, 13 tidak dilampirkan; penjelasan bagian itu berasal dari instruksi UAS dan pengetahuan umum Dart.
-- `LOG-AI.md` dan refleksi di proyek hanya kerangka. Kejadian AI keliru, bagian tanpa AI, dan isi refleksi tidak dikarang.
-  Isi dengan pengalaman nyata masing-masing; refleksi dan modifikasi langsung saat demo harus tanpa AI.
-
-## 8. Yang harus dikerjakan kelompok berikutnya
-1. Ekstrak zip, `cd parkir_pintar`, jalankan: `dart pub get`, `dart format .`, `dart analyze`, `dart run lib/main.dart`, `dart run uji/uji_project.dart`.
-2. Perbaiki temuan jika ada, lalu catat di `LOG-AI.md`.
-3. Bagi tugas sesuai dokumen panduan (nama berkas di tabel dokumen mengikuti struktur 28 berkas; padanannya ada di tabel bagian 6 di atas).
-4. Pastikan tiap anggota punya minimal 6 commit bermakna dan menulis refleksi sendiri.
-
-## 9. Permintaan terakhir: versi minimal 8 kelas dan catatan percakapan
-- Pengguna meminta zip terbaru dengan minimal 8 kelas, lebih sederhana, tetap sesuai modul UAS, dan seluruh percakapan dicatat di berkas `.md` (berkas ini).
-- Keadaan zip terbaru: 12 berkas di `lib/`, 17 kelas non-exception (syarat UAS minimal 8 terpenuhi), 13 kebutuhan teknis tetap ada.
-- Kelas sengaja tidak dikurangi lagi: tiap kelas menjadi bukti satu kebutuhan UAS (tiga subclass kendaraan, hierarki slot, hierarki exception,
-  `Repositori` generic, dua implementasi sensor untuk DIP). Mengurangi lagi berarti mengubah perilaku tanpa bisa dijalankan di Dart oleh Claude.
-- Berkas ini diperbarui: tabel pembagian tugas pada dokumen panduan memakai nama berkas lama; gunakan tabel padanan di bagian 6.

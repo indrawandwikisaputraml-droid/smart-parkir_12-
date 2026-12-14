@@ -27,6 +27,11 @@ kata-kata sendiri.
 - Pengguna melampirkan instruksi UAS (Project Akhir PBO) dan memilih Domain A (Parkir Pintar Kampus).
 - Diminta: langkah pengerjaan detail, 100% sesuai instruksi UAS, dengan keterangan diambil dari modul berapa, dikerjakan sampai selesai.
 - Hasil: proyek Dart `parkir_pintar` (aplikasi konsol), panduan pengerjaan, README, LOG-AI, Checkpoint 1, dan kerangka refleksi.
+- **Diskusi Kelompok:** Kelompok menyepakati pemilihan **Domain A — Sistem Parkir Pintar Kampus** sesuai dokumen *Project Akhir PBO* dengan tiga aturan bisnis karangan sendiri:
+  1. **K1:** Parkir berapa menit pun ditagih minimum 1 jam.
+  2. **K2:** Tarif maksimum per siklus 24 jam (Motor Rp10.000, Mobil Rp30.000, Listrik Rp40.000).
+  3. **K3:** Kartu langganan yang sudah kedaluwarsa tidak memberikan potongan tarif.
+- **Konsultasi Desain Awal dengan AI:** Meminta pemetaan 13 kebutuhan teknis UAS ke dalam kerangka proyek Dart beserta draf dokumen `README.md`, `LOG-AI.md`, dan `CHECKPOINT-1-desain-awal.md`.
 
 ## 2. Kendala `dart analyze`
 - Pengguna mengirim tangkapan layar: "Found no pubspec.yaml" dan error di `sistem_parkir.dart:187:51`

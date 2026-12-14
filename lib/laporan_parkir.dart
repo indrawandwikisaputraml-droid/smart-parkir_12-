@@ -1,6 +1,5 @@
 import 'antarmuka.dart';
 import 'aturan_parkir.dart';
-import 'kendaraan.dart';
 import 'slot_parkir.dart';
 import 'transaksi_parkir.dart';
 

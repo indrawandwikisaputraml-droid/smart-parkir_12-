@@ -1,4 +1,6 @@
 import 'dart:async';
+import 'package:parkir_pintar/antarmuka.dart';
+
 import 'kegagalan_parkir.dart';
 import 'kendaraan.dart';
 import 'laporan_parkir.dart';
@@ -149,9 +151,7 @@ class SistemParkir {
     SlotParkir slot,
   ) async {
     try {
-      final terisi = await _sensor
-          .bacaTerisi(slot)
-          .timeout(batasWaktuSensor);
+      final terisi = await _sensor.bacaTerisi(slot).timeout(batasWaktuSensor);
 
       return HasilBacaSensor(
         kodeSlot: slot.kode,

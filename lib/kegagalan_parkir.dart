@@ -53,7 +53,6 @@ class SlotPenuh extends KegagalanParkir {
   String get kode => 'SLOT_PENUH';
 }
 
-
 class SensorGagal extends KegagalanParkir {
   SensorGagal({required this.kodeSlot, required this.penyebab})
       : super('Sensor slot $kodeSlot gagal: $penyebab.');

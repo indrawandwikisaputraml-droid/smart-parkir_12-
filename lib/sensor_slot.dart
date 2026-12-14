@@ -2,50 +2,55 @@ import 'kegagalan_parkir.dart';
 import 'slot_parkir.dart';
 
 abstract class SensorSlot {
+  /// Membaca apakah [slot] terisi. Butuh waktu, dan bisa gagal.
   Future<bool> bacaTerisi(SlotParkir slot);
 }
 
 class SensorSimulasi implements SensorSlot {
-  SensorSimulasi({this.penundaan = const Duration(milliseconds: 100)});
+  SensorSimulasi({
+    this.tundaBawaan = const Duration(milliseconds: 100),
+    this.tundaPerSlot = const {},
+  });
 
-  final Duration penundaan;
+  final Duration tundaBawaan;
+  final Map<String, Duration> tundaPerSlot;
 
   @override
   Future<bool> bacaTerisi(SlotParkir slot) async {
-    await Future<void>.delayed(penundaan);
+    final tunda = tundaPerSlot[slot.kode] ?? tundaBawaan;
+    await Future<void>.delayed(tunda);
     return slot.terisi;
   }
 }
 
 class SensorPalsu implements SensorSlot {
   SensorPalsu({
-    this.jawaban = false,
-    this.rusak = false,
-    this.penundaan = Duration.zero,
+    this.jawaban = const {},
+    this.rusak = const {},
+    this.tunda = const {},
   });
 
-  final bool jawaban;
-  final bool rusak;
-  final Duration penundaan;
+  final Map<String, bool> jawaban;
+  final Set<String> rusak;
+  final Map<String, Duration> tunda;
 
   @override
   Future<bool> bacaTerisi(SlotParkir slot) async {
-    await Future<void>.delayed(penundaan);
-    if (rusak) {
+    final jeda = tunda[slot.kode];
+    if (jeda != null) {
+      await Future<void>.delayed(jeda);
+    }
+    if (rusak.contains(slot.kode)) {
       throw SensorGagal(kodeSlot: slot.kode, penyebab: 'sensor rusak');
     }
-    return jawaban;
+    return jawaban[slot.kode] ?? false;
   }
 }
 
 class HasilBacaSensor {
-  const HasilBacaSensor.sukses({required this.kodeSlot, required this.terisi})
-      : galat = null;
-  const HasilBacaSensor.gagal({required this.kodeSlot, required this.galat})
-      : terisi = null;
-
+  HasilBacaSensor({required this.kodeSlot, this.terisi, this.kegagalan});
   final String kodeSlot;
   final bool? terisi;
-  final String? galat;
-  bool get berhasil => galat == null;
+  final KegagalanParkir? kegagalan;
+  bool get berhasil => kegagalan == null;
 }

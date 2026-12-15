@@ -231,10 +231,9 @@ classDiagram
 
 | Anggota | Tanggung jawab utama | Berkas |
 |---|---|---|
-| [MIFTAHUL ULUM] | [tugas ulum
-- repositori.dart ✅ sensor_slot.dart ✅laporan_parkir.dart ✅parkir_pintar.dart ✅ main.dart (semua)] | [ SUDAH] |
-| [INDRAWAN DWIKI SAPUTRA] | [Pubspec.yaml (SUDAH) Analysis_options.yaml (SUDAH) Aturan_parkir.dart (UDAH) Antarmuka.dart (UDAH) Kendaran.dart (UDAH)] | [ SUDAH ] |
-| [ASTI RENATA] | [tugas asti kegagalan_parkir.dart✔️ slot_parkir.dart✔️ transaksi_parkir.dart✔️sistem_parkir.dart] | [ SUDAH ] |
+| [MIFTAHUL ULUM] | [mis. hierarki kendaraan, tarif, kartu langganan] | [ -] |
+| [INDRAWAN DWIKI SAPUTRA] | [mis. slot, transaksi, aturan bisnis, exception] | [- ] |
+| [ASTI RENATA] | [mis. asinkron, laporan, pengujian, dokumentasi] | [ - ] |
 
 ## 8. Perubahan dari desain awal (Checkpoint 1)
 

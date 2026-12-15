@@ -1,15 +1,11 @@
 import 'antarmuka.dart';
 
 /// Wadah generic untuk objek yang punya kunci unik.
-///
 /// [T] harus mengimplementasikan [BerKunci].
 class Repositori<T extends BerKunci> {
   final Map<String, T> _data = {};
 
-  /// Jumlah item yang tersimpan.
   int get jumlah => _data.length;
-
-  /// Seluruh item, sesuai urutan penambahan.
   List<T> get semua => _data.values.toList();
 
   /// Menambahkan [item]; melempar [ArgumentError] jika kuncinya sudah ada.

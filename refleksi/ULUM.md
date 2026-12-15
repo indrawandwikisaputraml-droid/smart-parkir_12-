@@ -21,7 +21,7 @@
    Jika saya tidak mengalaminya sendiri, ceritakan kejadian dari anggota lain yang paling saya pahami.
 
    **Jawaban**
-   [ISI]
+   [AI kode kadang tidak sesuai dengan alur project yang kita mau]
 
 4. **Jika project ini diulang, apa yang akan saya rancang berbeda, dan mengapa?**
 

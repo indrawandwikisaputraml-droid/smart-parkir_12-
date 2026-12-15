@@ -221,7 +221,7 @@ classDiagram
 | 8 | Exception (Modul 10) | `lib/kegagalan_parkir.dart` → `KegagalanParkir` + 5 turunan yang membawa data; `ArgumentError`/`StateError` sebagai Error; `SistemParkir.bacaSemuaSensor` tetap lanjut walau sebagian sensor gagal | Kegagalan bisnis (slot penuh) bisa dipulihkan sehingga jadi Exception; salah pakai oleh pemrogram (plat ngawur) jadi Error. | [-] |
 | 9 | SOLID / DIP (Modul 11) | `SistemParkir({required SensorSlot sensor})` dengan implementasi `SensorSimulasi` dan `SensorPalsu` (untuk uji) | Sistem tidak peduli sensor asli atau palsu, jadi bisa diuji tanpa menunggu sensor nyata. | [-] |
 | 10 | Coding standard (Modul 11) | `analysis_options.yaml`; kode lolos `dart analyze` dan sudah `dart format` | Menjaga gaya penulisan seragam antar anggota dan menangkap kesalahan sejak awal. | [SUDAH] |
-| 11 | Asinkron (Modul 13) | `SensorSimulasi.bacaTerisi` (`Future.delayed`); `SistemParkir.bacaSemuaSensor` (`Future.wait`); `_bacaSatuSensor` (`timeout`, `try`/`await`); `SistemParkir.pantauKeterisi` (`async*`) diterima dengan `await for` di `lib/main.dart` dan `uji/uji_project.dart` | Sensor butuh waktu menjawab; membaca semuanya bersamaan lebih cepat, dan sensor yang macet tidak boleh menghentikan yang lain. | [] |
+| 11 | Asinkron (Modul 13) | `SensorSimulasi.bacaTerisi` (`Future.delayed`); `SistemParkir.bacaSemuaSensor` (`Future.wait`); `_bacaSatuSensor` (`timeout`, `try`/`await`); `SistemParkir.pantauKeterisi` (`async*`) diterima dengan `await for` di `lib/main.dart` dan `uji/uji_project.dart` | Sensor butuh waktu menjawab; membaca semuanya bersamaan lebih cepat, dan sensor yang macet tidak boleh menghentikan yang lain. | [SUDAH] |
 | 12 | Dokumentasi (Modul 1–11) | Doc comment `///` di seluruh anggota publik; README ini; diagram Mermaid di atas | Orang lain (dan kami sendiri nanti) bisa memahami tujuan tiap kelas tanpa membaca isinya. | [-] |
 | 13 | Pengujian (Modul 11) | `uji/uji_project.dart` → fungsi `periksa()` dan `periksaMelempar()`; 42 pemeriksaan, 13 skenario kegagalan | Memastikan aturan bisnis benar-benar ditegakkan, termasuk saat dilanggar. | [-] |
 
@@ -231,9 +231,13 @@ classDiagram
 
 | Anggota | Tanggung jawab utama | Berkas |
 |---|---|---|
-| [MIFTAHUL ULUM] | [mis. hierarki kendaraan, tarif, kartu langganan] | [ -] |
-| [INDRAWAN DWIKI SAPUTRA] | [mis. slot, transaksi, aturan bisnis, exception] | [- ] |
-| [ASTI RENATA] | [mis. asinkron, laporan, pengujian, dokumentasi] | [ - ] |
+| [MIFTAHUL ULUM] | [tugas ulum
+- repositori.dart ✅ sensor_slot.dart ✅laporan_parkir.dart ✅parkir_pintar.dart ✅ main.dart (semua)] | [ SUDAH] |
+| [INDRAWAN DWIKI SAPUTRA] | [Tugas indra
+Pubspec.yaml (SUDAH)
+Analysis_options.yaml (SUDAH) Aturan_parkir.dart (UDAH) Antarmuka.dart (UDAH) Kendaran.dart (UDAH)] | [ SUDAH ] |
+| [ASTI RENATA] | [tugas astii
+kegagalan_parkir.dart✔️ slot_parkir.dart✔️ transaksi_parkir.dart✔️sistem_parkir.dart] | [ SUDAH ] |
 
 ## 8. Perubahan dari desain awal (Checkpoint 1)
 

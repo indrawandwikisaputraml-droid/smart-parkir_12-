@@ -1,6 +1,6 @@
 # Parkir Pintar Kampus (Domain A) — Project Akhir PBO
 
-> **Anggota kelompok:** [Nama Anggota 1] · [Nama Anggota 2] · [Nama Anggota 3]
+> **Anggota kelompok:** [miftahul ulum] · [asti renata] · [indrawan dwiki saputra]
 > **Mata kuliah:** Pemrograman Berorientasi Objek (Dart)
 
 ## 1. Deskripsi singkat
@@ -231,8 +231,8 @@ classDiagram
 
 | Anggota | Tanggung jawab utama | Berkas |
 |---|---|---|
-| [Nama Anggota 1] | [mis. hierarki kendaraan, tarif, kartu langganan] | [isi] |
-| [Nama Anggota 2] | [mis. slot, transaksi, aturan bisnis, exception] | [isi] |
+| [MIFTAHUL ULUM] | [mis. hierarki kendaraan, tarif, kartu langganan] | [isi] |
+| [INDRAWAN] | [mis. slot, transaksi, aturan bisnis, exception] | [isi] |
 | [Nama Anggota 3] | [mis. asinkron, laporan, pengujian, dokumentasi] | [isi] |
 
 ## 8. Perubahan dari desain awal (Checkpoint 1)

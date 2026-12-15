@@ -1,4 +1,4 @@
-# Log Penggunaan AI — [Nama Kelompok]
+# Log Penggunaan AI — [KELOMPOK 1 DOMAIN A]
 
 > **PERINGATAN:** berkas ini harus **jujur** dan diisi **sepanjang pengerjaan**.
 > Bagian yang bertanda `[ISI]` sengaja dikosongkan: hanya Anda yang tahu apa
